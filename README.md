@@ -26,8 +26,9 @@ conda activate largecsv
 pip install -r requirements.txt --use-pep517
 
 ```
-
-
+### STEP 03- extract the articles.zip file in the data folder
+```bash
+pip install -r requirements.txt --use-pep517
 ```bash
 # Finally run the following command
 python main.py
